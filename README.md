@@ -1,18 +1,105 @@
-# 💫 About Me:
-Advanced Full-Stack development using React, Laravel, Python, and CodeIgniter<br>Building secure REST APIs with Laravel Passport and JWT authentication<br>Working with MySQL and MongoDB<br>System design and scalable architecture<br>API performance optimization<br>Docker and Kubernetes deployments<br>
+# Hi 👋 I'm Krishn Kumar Soni
 
+### Software Engineer | Backend & Full-Stack Development
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/krishn-kumar-soni-678506125) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishna.barhi@gmail.com) 
+I build reliable, scalable web applications and backend systems with a focus on **clean architecture, integrations, performance, and real-world business workflows**.
 
-# 💻 Tech Stack:
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=KrishnaBarhi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=KrishnaBarhi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KrishnaBarhi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+My experience includes developing production applications, designing APIs, working with complex data flows, modernizing legacy systems, and taking applications from development through deployment.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KrishnaBarhi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I Work On
+
+* Scalable web applications and backend services
+* REST APIs and third-party integrations
+* E-commerce and marketplace workflows
+* Order, inventory, and data synchronization
+* Authentication and secure API design
+* Background jobs and automation
+* Database design and performance optimization
+* Legacy application modernization
+* Production deployment and troubleshooting
+* SEO-focused web applications
+
+---
+
+## Technology
+
+**Languages & Frameworks**
+
+Python · Django · PHP · Laravel · CodeIgniter · JavaScript · TypeScript · React · Next.js
+
+**Databases**
+
+PostgreSQL · MySQL · MongoDB
+
+**APIs & Architecture**
+
+REST · GraphQL · JWT · API Integrations · System Design
+
+**Infrastructure & Tools**
+
+Docker · Nginx · Git · GitHub · CI/CD · Linux · Cloud
+
+---
+
+## Engineering Approach
+
+I focus on building software that is:
+
+* **Maintainable** — clear structure and practical architecture
+* **Reliable** — designed with production behaviour in mind
+* **Performant** — optimized at the application and database level
+* **Secure** — with appropriate authentication and data protection
+* **Business-focused** — technology decisions driven by actual requirements
+
+I also enjoy working with existing systems — understanding legacy architecture, improving it incrementally, and modernizing it without unnecessarily disrupting business operations.
+
+---
+
+## Areas of Experience
+
+### E-commerce & Integrations
+
+Experience with systems involving product catalogs, inventory, orders, marketplace integrations, seller workflows, customer communication, analytics, and automated synchronization.
+
+### Backend & APIs
+
+Building backend services, REST APIs, authentication systems, integrations, background processes, and data-driven workflows.
+
+### Modernization
+
+Migrating and improving legacy applications while maintaining existing business logic, scheduled processes, integrations, and production workflows.
+
+### Production Engineering
+
+Hands-on experience with application deployment, server configuration, Nginx, databases, scheduled jobs, environment configuration, troubleshooting, and production support.
+
+---
+
+## Currently Exploring
+
+* Advanced Python architecture
+* Next.js and modern web architecture
+* PostgreSQL optimization
+* Cloud & production infrastructure
+* System design
+* AI-assisted software development
+
+---
+
+## Professional Work
+
+Some of the systems I've worked on are proprietary and contain confidential business logic, so they are intentionally not published here.
+
+This profile highlights my **public work, technical interests, independent projects, and engineering approach**.
+
+---
+
+## Let's Connect
+
+I'm interested in opportunities where I can contribute to challenging engineering problems, scalable products, integrations, and business-critical applications.
+
+**LinkedIn:** [Krishn Kumar Soni](https://linkedin.com/in/krishn-kumar-soni-678506125)
+
+**Email:** [krishna.barhi@gmail.com](mailto:krishna.barhi@gmail.com)
