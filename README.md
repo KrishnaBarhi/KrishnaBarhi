@@ -27,7 +27,7 @@ My experience includes developing production applications, designing APIs, worki
 
 **Languages & Frameworks**
 
-Python · Django · PHP · Laravel · CodeIgniter · JavaScript · TypeScript · React · Next.js
+Python · FastAPI · PHP · Laravel · CodeIgniter · JavaScript · TypeScript · React · Next.js
 
 **Databases**
 
